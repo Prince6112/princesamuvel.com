@@ -1,14 +1,12 @@
 ---
-title: Faithful with the talent
-date: 2026-12-02
+title: Faithful with the Talent
+date: 2026-12-03
 type: reflection
-description: Why this site exists. Some thoughts from reading the parable of the talents in Matthew 25.
+description: Why this site exists, and what the parable of the talents taught me about being faithful.
 source: Matthew 25:14–30
 ---
 
-This whole website began with a Bible passage.
-
-I was reading Matthew 25 and got stuck on one of the stories Jesus tells there, the parable of the talents. I couldn't move past it for a while, and this site is, in a way, what came out of that.
+This whole website began with a Bible passage. I was reading Matthew 25 and got stuck on one of the stories Jesus tells there almost 2000 years ago which is still relevant today – the parable of the talents. I couldn't move past it for a while, and this site is, in a way, what came out of that.
 
 ## The story
 
@@ -22,7 +20,9 @@ The first servant goes off, trades with his five and makes five more. The second
 
 After a long time, the master comes back and asks them to settle accounts. The first two bring him double what they were given, and he says the same words to both of them:
 
-> "Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord." (Matthew 25:21)
+> Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.
+>
+> <cite>Matthew 25:21</cite>
 
 Then the third servant comes. He says he knew his master was a hard man, so he was afraid, and he hid the talent in the ground. Here, he says, you have what is yours. The master is not pleased. He calls him wicked and lazy, and tells him he could at least have left the money with the bankers so it earned some interest. The one talent is taken from him and given to the servant who now has ten.
 
@@ -32,7 +32,7 @@ When I finished reading, I sat with one question: what would that talent be for 
 
 What has God placed in my hands that I could use so that His name is glorified?
 
-I started with the obvious. By profession I'm a data scientist, and along the way I've learned to build websites. That's something I can do. I also write. I've always enjoyed writing and journaling, and I realised I could write down what God puts on my heart and share it, instead of leaving it in a notebook.
+I started with the obvious. By profession I'm a data scientist, and along the way I've learned to build websites. That's something I can do. I also write. I've always enjoyed writing and journaling, and I realised I could write down what God puts on my heart and share it, instead of leaving it in my personal notebook.
 
 So that's how this website was born. Nothing grand. It's just me trying to be faithful with what has been entrusted to me, so that it brings glory to Him.
 
@@ -61,7 +61,3 @@ Thanks for reading this far, if you've made it this far.
 Before you go, I'd gently nudge you to sit with the same question I did: what talents has God placed in your hands today? What could you explore, try, experiment with, and maybe even fail at, instead of burying them somewhere safe?
 
 I'd love to hear what comes to mind. Write to me at [prince.sam.ss@gmail.com](mailto:prince.sam.ss@gmail.com). :)
-
----
-
-*Bible quotations are from the World English Bible (public domain).*
